@@ -20,6 +20,8 @@ The app delegates biometric verification and protected local storage to the mobi
 
 The app communicates with a server that the user explicitly enrolled. The server stores the device public identity and validates signed one-time approvals.
 
+Closed-beta deployments require a direct network route from the phone to the enrolled local server. Network reachability does not replace device enrollment, local user confirmation, challenge validation, or signature verification.
+
 ### Dashboard browser
 
 The browser receives a private binding when it creates a login challenge. Mobile approval alone does not allow a different browser to claim the session.

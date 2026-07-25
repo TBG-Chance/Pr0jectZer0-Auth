@@ -26,6 +26,10 @@ There is no second dashboard PIN prompt in the normal registered-device flow.
 
 The app distinguishes enrollment codes from login codes. Enrollment codes register a new trust relationship; login codes request approval from a phone that is already enrolled.
 
+## Local-Beta Connectivity
+
+The phone must be able to reach the local Pr0jectZer0 server address shown during enrollment and login approval. Both devices normally use the same trusted network during closed-beta testing. VPN routing, wireless client isolation, or a host firewall can prevent the phone from reaching the server even when the dashboard works locally on the server computer.
+
 ## Recovery Direction
 
 Planned recovery work includes clearer device revocation, guided replacement-phone enrollment, maintenance access, lost-device handling, and administrator-visible authentication-device management.

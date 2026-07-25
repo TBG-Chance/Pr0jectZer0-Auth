@@ -2,9 +2,9 @@
 
 This roadmap communicates current direction and is not a contractual delivery commitment.
 
-## Validated Development Preview
+## Validated Closed-Beta Integration
 
-- Local server enrollment
+- Installed Windows beta-server enrollment
 - Trusted-server persistence
 - Physical Android device operation
 - Biometric confirmation
@@ -12,6 +12,7 @@ This roadmap communicates current direction and is not a contractual delivery co
 - Signed dashboard approval
 - Browser-bound session completion
 - Trusted-device status presentation
+- Dashboard approval across a local wireless network
 
 ## Next — Device Management and Recovery
 
@@ -36,6 +37,7 @@ This roadmap communicates current direction and is not a contractual delivery co
 - Versioning and upgrade testing
 - Compatibility matrix and physical-device test plan
 - Distribution-channel evaluation
+- Closed-test distribution and guided installation
 
 ## Experience and Accessibility
 

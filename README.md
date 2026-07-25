@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="Status" src="https://img.shields.io/badge/status-functional%20development%20preview-0077b6">
+  <img alt="Status" src="https://img.shields.io/badge/status-closed%20beta%20companion-0077b6">
   <img alt="Platform" src="https://img.shields.io/badge/validated-Android-3ddc84">
   <img alt="Authentication" src="https://img.shields.io/badge/approval-biometric%20or%20app%20PIN-20b2aa">
   <img alt="Repository" src="https://img.shields.io/badge/repository-documentation%20only-263238">
@@ -62,11 +62,11 @@ sequenceDiagram
 
 See the public [Security Model](docs/SECURITY_MODEL.md) and [User Flow](docs/USER_FLOW.md).
 
-## Validated Development Milestone
+## Validated Closed-Beta Milestone
 
 The current private development build has demonstrated:
 
-- Enrollment with a local Pr0jectZer0 server
+- Enrollment with an installed Windows Pr0jectZer0 beta server
 - Physical Android device operation
 - OS biometric confirmation
 - App-local PIN fallback
@@ -74,8 +74,9 @@ The current private development build has demonstrated:
 - Automatic browser session completion
 - Persistent trusted-server state
 - Correct trusted-device status presentation
+- Dashboard approval across a local wireless network
 
-This is a development preview, not a generally available release, security certification, or public app-store distribution.
+This is a controlled development beta, not a generally available release, security certification, or public app-store distribution.
 
 ## Repository Policy
 
@@ -89,7 +90,7 @@ Near-term work focuses on recovery and revocation UX, native key-storage hardeni
 
 ## Status
 
-Pr0jectZer0 Auth is under active private development. Features, screenshots, platform support, release timing, and distribution plans may change.
+Pr0jectZer0 Auth is under active private closed-beta development. Features, screenshots, platform support, release timing, and distribution plans may change.
 
 ## Website and Contact
 
