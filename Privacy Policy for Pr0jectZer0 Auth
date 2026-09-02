@@ -1,0 +1,70 @@
+# Privacy Policy for Pr0jectZer0 Auth
+
+Effective date: September 2, 2026
+
+The Bostrom Group LLC (“TBG,” “we,” “us,” or “our”) provides Pr0jectZer0 Auth, a mobile authentication application designed to pair with and approve authentication requests from a compatible Pr0jectZer0 server.
+
+## Information We Collect
+
+Pr0jectZer0 Auth does not require a cloud account and does not collect, sell, rent, or use personal information for advertising.
+
+The application may process the following information locally on the user’s device:
+
+* Device-pairing credentials and cryptographic keys
+* Pr0jectZer0 server identity and connection information
+* Authentication requests and approval responses
+* Application configuration and security status
+* QR-code data used to pair the application with a compatible server
+
+This information is used solely to pair the mobile device with a Pr0jectZer0 server and securely approve or deny authentication requests.
+
+## Camera Access
+
+Pr0jectZer0 Auth requests access to the device camera only to scan a Pr0jectZer0 pairing QR code. Camera images and video are not recorded, retained, transmitted to The Bostrom Group, or used for advertising or analytics.
+
+## Local Network Communication
+
+The application communicates directly with a compatible Pr0jectZer0 server selected by the user or the user’s organization. Authentication and pairing information may be transmitted between the application and that server over the configured network connection.
+
+The Bostrom Group does not receive or centrally store this information when the application is used in its local-only configuration. Information processed or retained by an organization’s Pr0jectZer0 server is subject to that organization’s policies and administrative controls.
+
+## Data Storage and Security
+
+Pairing credentials and cryptographic material are stored locally using Android security mechanisms and, where supported, hardware-backed secure storage. Reasonable safeguards are used to protect information during storage and transmission.
+
+No system is completely secure, and we cannot guarantee absolute protection against every unauthorized-access attempt.
+
+## Data Sharing
+
+Pr0jectZer0 Auth does not sell personal information or share user information with advertisers or data brokers.
+
+Information is exchanged only with the Pr0jectZer0 server intentionally paired by the user. We may disclose information if required by applicable law or a valid legal process.
+
+Google Play and the Android operating system may independently process information relating to application downloads, updates, device compatibility, security, and diagnostics under Google’s own terms and privacy policies.
+
+## Analytics and Advertising
+
+Pr0jectZer0 Auth does not contain advertising and does not use user data for targeted advertising. The application does not use third-party behavioral analytics services.
+
+## Data Retention and Deletion
+
+Locally stored pairing information remains on the device until the user unpairs the device, clears the application’s data, or uninstalls the application.
+
+Users may delete locally stored application data through the application’s available controls or through Android system settings. Administrators of a paired Pr0jectZer0 server may separately manage server-side authentication records according to their organization’s policies.
+
+## Children’s Privacy
+
+Pr0jectZer0 Auth is intended for authorized business, cybersecurity, and information-technology users. It is not directed to children under 13, and we do not knowingly collect personal information from children.
+
+## Changes to This Policy
+
+We may revise this Privacy Policy when the application’s features or data practices change. The updated policy will be posted at this location with a revised effective date.
+
+## Contact Us
+
+For privacy questions or requests concerning Pr0jectZer0 Auth, contact:
+
+The Bostrom Group LLC
+Peoria, Arizona, United States
+Email: [Chance@thebostromgroup.com](mailto:info@thebostromgroup.com)
+Website: https://thebostromgroup.com
